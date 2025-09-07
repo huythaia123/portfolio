@@ -15,11 +15,8 @@ export default function Header() {
                 </span>
                 <ul className='flex gap-12'>
                     {headerNav.map((headerItem, index) => (
-                        <a href={headerItem.href} className='group py-4'>
-                            <li
-                                key={index}
-                                className="relative cursor-pointer font-medium after:absolute after:-bottom-0.5 after:left-0 after:h-0.5 after:w-0 after:bg-gray-600 after:transition-[width] after:duration-[0.3s] after:ease-[ease] after:content-[''] group-hover:after:w-full"
-                            >
+                        <a key={index} href={headerItem.href} className='group py-4'>
+                            <li className="relative cursor-pointer font-medium after:absolute after:-bottom-0.5 after:left-0 after:h-0.5 after:w-0 after:bg-gray-600 after:transition-[width] after:duration-[0.3s] after:ease-[ease] after:content-[''] group-hover:after:w-full">
                                 {headerItem.title}
                             </li>
                         </a>

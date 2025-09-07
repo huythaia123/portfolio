@@ -10,10 +10,12 @@ type ProjectItemProps = {
 
 function ProjectItem({ reverse = false }: ProjectItemProps) {
     return (
-        <div className={`grid aspect-[992/524] max-w-248 grid-cols-2 overflow-hidden rounded-xl border`}>
+        <div
+            className={`grid aspect-[992/524] max-w-248 grid-cols-2 overflow-hidden rounded-xl border bg-white`}
+        >
             <div className={`flex items-center justify-center p-22 ` + `${reverse ? 'order-1' : ''}`}>
                 <div className={`flex flex-col gap-6`}>
-                    <h2 className='text-xl font-semibold'>Project's name</h2>
+                    <h2 className='text-4xl font-semibold'>Project's name</h2>
                     <p className='text-sm text-muted-foreground'>
                         I created this personal project in order to show how to create an interface in Figma
                         using a portfolio as an example.
@@ -45,7 +47,9 @@ export default function Projects() {
                     <ProjectItem key={index} reverse={index % 2 !== 0} />
                 ))}
 
-            <p>More</p>
+            <Button variant='outline' className='w-fit rounded-full'>
+                See more projects
+            </Button>
         </div>
     )
 }
