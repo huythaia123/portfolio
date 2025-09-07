@@ -1,0 +1,24 @@
+.headerNav {
+    display: flex;
+    gap: 16px;
+}
+
+.headerNavItem {
+    position: relative;
+    cursor: pointer;
+}
+
+.headerNavItem::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: black;
+    transition: width 0.3s ease;
+}
+
+.headerNavItem:hover::after {
+    width: 100%;
+}
