@@ -17,20 +17,13 @@ export default function Contacts() {
                     <div className='grid gap-6'>
                         <div className='grid gap-2'>
                             <Label htmlFor='name'>Name</Label>
-                            <Input id='name' type='text' name='name' required autoFocus />
+                            <Input id='name' type='text' name='name' required />
                             <InputError message={errors.name} />
                         </div>
 
                         <div className='grid gap-2'>
                             <Label htmlFor='email'>Email address</Label>
-                            <Input
-                                id='email'
-                                type='email'
-                                name='email'
-                                required
-                                autoFocus
-                                autoComplete='email'
-                            />
+                            <Input id='email' type='email' name='email' required autoComplete='email' />
                             <InputError message={errors.email} />
                         </div>
 
